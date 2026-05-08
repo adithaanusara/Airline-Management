@@ -1,4 +1,4 @@
-package lk.ijse.cmjd112.AirTicketPoint;
+package lk.ijse.cmjd112.AirTicketPoint.dto;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
